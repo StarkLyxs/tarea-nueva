@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #001f3f, #0074D9);
+    text-align: center;
+    padding: 30px;
+    color: #fff;
+}
+
+h1, h2 {
+    color: #cce4ff;
+}
+
+form {
+    background: #f0f8ff;
+    color: #003366;
+    padding: 20px;
+    margin: 20px auto;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,50,0.3);
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #0074D9;
+    border-radius: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    margin-top: 10px;
+    background: #0052cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3399ff;
+}
+
+.logout-btn {
+    background: #003366;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background: #004c99;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 20px auto;
+    background: #f0f8ff;
+    color: #003366;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 8px rgba(0,0,80,0.2);
+}
+
+th, td {
+    border: 1px solid #0074D9;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #0052cc;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #e6f2ff;
+}
+
+tr:hover {
+    background-color: #cce4ff;
+}
+
+img {
+    border-radius: 6px;
+}
+
+.eliminar-btn {
+    background: #004c99;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    font-size: 13px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.eliminar-btn:hover {
+    background: #0066cc;
+}
+
+.titulo-tabla {
+    background: #00264d;
+    color: #cce4ff;
+    font-size: 20px;
+}
+
+.mensaje-exito {
+    background: #00aaff;
+    color: white;
+    padding: 10px;
+    width: 50%;
+    margin: 10px auto;
+    border-radius: 5px;
+}
